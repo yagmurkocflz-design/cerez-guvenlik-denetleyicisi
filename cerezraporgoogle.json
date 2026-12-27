@@ -1,0 +1,33 @@
+{
+    "hedef_url": "https://google.com",
+    "tarama_zamani": "2026-12-27 12:45:50",
+    "toplam_cerez": 3,
+    "bulgular": [
+        {
+            "cerez_adi": "__Secure-STRP",
+            "secure_var_mi": true,
+            "httponly_var_mi": true,
+            "eksik_bayraklar": [],
+            "severity": "Low",
+            "oneri": "HttpOnly ve Secure bayraklari mevcut. Ek olarak SameSite bayragi da kontrol edilmelidir."
+        },
+        {
+            "cerez_adi": "AEC",
+            "secure_var_mi": true,
+            "httponly_var_mi": true,
+            "eksik_bayraklar": [],
+            "severity": "Low",
+            "oneri": "HttpOnly ve Secure bayraklari mevcut. Ek olarak SameSite bayragi da kontrol edilmelidir."
+        },
+        {
+            "cerez_adi": "NID",
+            "secure_var_mi": false,
+            "httponly_var_mi": true,
+            "eksik_bayraklar": [
+                "Secure"
+            ],
+            "severity": "Medium",
+            "oneri": "Cerez sifresiz HTTP uzerinden iletilerek dinlenebilir. Set-Cookie basligina Secure bayragini ekleyin."
+        }
+    ]
+}
